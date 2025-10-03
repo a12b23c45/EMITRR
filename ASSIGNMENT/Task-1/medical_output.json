@@ -1,0 +1,25 @@
+{
+    "Patient_Name": "Ms. Jones",
+    "Symptoms": [
+        "Back Pain",
+        "Discomfort",
+        "Stiffness"
+    ],
+    "Diagnosis": "Whiplash injury",
+    "Treatment": [
+        "Painkillers",
+        "10 physiotherapy sessions"
+    ],
+    "Current_Status": "The patient suffered a whiplash injury in a car accident last September. She had to go through ten sessions of physiotherapy to help with the stiffness and discomfort. There are no signs of long-term damage or degeneration. The patient is expected to make a full recovery within six months.",
+    "Prognosis": "Full recovery expected within six months",
+    "Keywords": [
+        "accident",
+        "whiplash",
+        "injury",
+        "discomfort",
+        "recovery",
+        "seatbelt",
+        "patient",
+        "physician"
+    ]
+}

@@ -1,0 +1,44 @@
+a) How would you train an NLP model to map medical transcripts into SOAP format?
+Define the task
+
+Input: Doctor-patient conversation.
+Output: SOAP note with four sections: Subjective, Objective, Assessment, Plan.
+
+Collect training data
+
+Use real or made-up conversations with SOAP notes.
+More examples help the model learn better.
+
+Prepare the data
+
+Clean the text and mark who is speaking.
+Split the conversation into sentences.
+
+Choose a model
+
+Seq2Seq: Treat it like translating conversation → SOAP note.
+Sentence classification + extraction: Label each sentence, then summarize it.
+Use medical language models (BioBERT, ClinicalBERT, GPT) for better understanding.
+
+Train the model
+
+Fine-tune on your dataset.
+Make sure it learns to fill the four SOAP sections correctly.
+
+Fix and standardize outputs
+
+Check the JSON structure and fill any missing sections.
+Use medical dictionaries (like SNOMED or UMLS) to standardize terms.
+
+
+b) What rule-based or deep-learning techniques would improve the accuracy of SOAP note generation?
+Rule-based techniques
+
+Look for keywords: “pain”, “ache”, “hurt” → Subjective.
+Words like “examined”, “vitals”, “observed” → Objective.
+
+Deep-learning techniques
+
+Domain-specific pretraining: Use medical NLP models for better understanding.
+Multi-task learning: Classify sentences AND summarize them jointly.
+

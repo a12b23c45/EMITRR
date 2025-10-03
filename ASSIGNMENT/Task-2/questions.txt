@@ -1,0 +1,19 @@
+a)How would you fine-tune BERT for medical sentiment detection?
+Fine-tuning BERT for medical sentiment involves these steps:
+->Choose a BERT variant suitable for medical text: 
+bert-base-uncased (general-purpose)
+->Prepare labeled data:
+Collect patient-doctor conversations or clinical notes.
+Label each sentence with sentiment categories like Anxious, Neutral, or Reassured.
+->Tokenize the data
+->Setup a Classification Model
+->Fine tune the Model
+
+b)- What datasets would you use for training a **healthcare-specific** sentiment model?
+There aren’t many large public datasets for patient sentiment, but options include:
+	1. i2b2 clinical notes datasets:
+		Contain real patient data (may need custom sentiment labels).
+	2. Medical conversation corpora:
+		Transcribed doctor-patient chats, which can be manually labelled.
+	3. Hospital or clinic review datasets:
+		Reviews often express anxiety, reassurance, or satisfaction — useful for sentiment labels.

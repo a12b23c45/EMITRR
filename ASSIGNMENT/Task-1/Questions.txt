@@ -1,0 +1,13 @@
+Q1
+a) How would you handle ambiguous or missing medical data in the transcript?
+In medical NLP, transcripts are often incomplete or informal, so handling missing or ambiguous information is important. 
+->If a field like Diagnosis, Prognosis, or Treatment can’t be reliably extracted, we can fill it with "Not specified" or "Unknown". This ensures the JSON output remains structured and consistent.
+->If we use a transformer-based NER model like BioClinicalBERT, we only accept entities with high confidence. 
+->For safety-critical data, any ambiguous cases should ideally be reviewed by a clinician rather than automatically filled, ensuring accuracy.
+
+
+b) What **pre-trained NLP models** would you use for medical summarization?
+The goal of medical summarization is to create a concise and accurate report from a patient conversation.
+->General-purpose summarization models: facebook/bart-large-cnn  Already used in the pipeline.
+->BioBART, BioT5, and PEGASUS: These are biomedical adaptations of popular transformer models like BART, T5, and PEGASUS, using corpora from PubMed and clinical sources. They have shown strong results in medical and clinical summarization benchmarks.
+->Keyword extraction / phrase detection: KeyBERT or YAKE can highlight the most relevant medical terms in the text.
